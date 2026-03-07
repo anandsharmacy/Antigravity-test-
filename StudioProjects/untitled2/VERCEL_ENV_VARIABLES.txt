@@ -1,0 +1,31 @@
+# ========================================
+# VERCEL ENVIRONMENT VARIABLES
+# ========================================
+# Copy and paste these into Vercel Dashboard
+# Settings → Environment Variables
+# ========================================
+
+VITE_SUPABASE_PROJECT_ID=zvbhaehxojklmzylpjri
+
+VITE_SUPABASE_URL=https://zvbhaehxojklmzylpjri.supabase.co
+
+VITE_SUPABASE_PUBLISHABLE_KEY=eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpc3MiOiJzdXBhYmFzZSIsInJlZiI6Inp2YmhhZWh4b2prbG16eWxwanJpIiwicm9sZSI6ImFub24iLCJpYXQiOjE3NzI4MTUyNjUsImV4cCI6MjA4ODM5MTI2NX0.D0yYFJe3e4qdnVgYZ9ouUxuBncNLukH_WahrKW1FFrU
+
+# ========================================
+# INSTRUCTIONS:
+# ========================================
+# 1. Go to https://vercel.com/dashboard
+# 2. Select your hostel-hub project
+# 3. Go to Settings → Environment Variables
+# 4. For each variable above:
+#    - Click "Add New"
+#    - Enter the variable name (e.g., VITE_SUPABASE_PROJECT_ID)
+#    - Enter the value (everything after the = sign)
+#    - Select all environments: Production, Preview, Development
+#    - Click "Save"
+# 5. After adding all variables, go to Deployments tab
+# 6. Click the three dots on the latest deployment
+# 7. Click "Redeploy" to apply the new variables
+# 8. Wait 2-3 minutes for deployment to complete
+# 9. Clear browser cache and test login!
+# ========================================
